@@ -68,9 +68,9 @@
   "teaching": {
     "current_courses": [
       {
-        "course_name": "Workshop: IOT",
+        "course_name": "Workshop: Machine Learning",
         "category": "Current",
-        "url": "https://github.com/cjundang/Workshop-IoT"
+        "url": "https://github.com/cjundang/workshop-Machine-Learning"
       }
     ],
     "previous_courses": [
