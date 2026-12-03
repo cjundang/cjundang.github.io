@@ -68,6 +68,11 @@
   "teaching": {
     "current_courses": [
       {
+        "course_name": "Workshop: OOP",
+        "category": "Current",
+        "url": "https://github.com/cjundang/Workshop-OOP"
+      },
+      {
         "course_name": "Workshop: Web Programmming",
         "category": "Current",
         "url": "https://github.com/cjundang/Workshop-Web-Programming"
